@@ -1,0 +1,17 @@
+# Nécessite mod_rewrite et "AllowOverride All" sur la racine du site.
+Options -Indexes
+DirectoryIndex index.php
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    # Dossiers jamais servis
+    RewriteRule ^(class|CRON|logs|back/sql|vendor/phpmailer[^/]*)(/|$) - [F,L]
+    # Configuration, gabarits et fichiers cachés (.git, .claude, .env...)
+    RewriteRule ^inc/conf[^/]*$ - [F,L]
+    RewriteRule (^|/)\.(?!well-known/) - [F,L]
+    RewriteRule \.(sql|bak|log|md|ini|lock|example|docx?|xlsx?|csv)$ - [F,L]
+</IfModule>
+# Sans mod_rewrite : le site est refusé plutôt que servi sans protection
+<IfModule !mod_rewrite.c>
+    Require all denied
+</IfModule>

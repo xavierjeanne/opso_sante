@@ -1,0 +1,26 @@
+<?php
+/*
+ * Configuration de l'environnement + SECRETS : MODÈLE.
+ * À copier en inc/conf.local.php (dev), ou hors du dossier web en production :
+ *   ../private/opso_sante.conf.php  ou  /etc/opso_sante/opso_sante.conf.php
+ * NE JAMAIS VERSIONNER.
+ */
+define('ENVIR', 'dev');                                  // dev | prod (prod : HTTPS imposé, erreurs masquées)
+define('URLSITE', 'http://srv-d-web/opso_sante/');       // avec le / final
+
+define('DB_HOST', 'localhost');
+define('DB_NAME', 'opso_sante');
+define('DB_USER', '');
+define('DB_PASSWORD', '');
+
+// E-mails. false : rien n'est envoyé ; en dev, le message est écrit dans logs/mails/
+define('SEND_MAIL', false);
+define('SMTP_HOST', '');
+define('SMTP_PORT', 587);
+define('SMTP_USER', '');
+define('SMTP_PASSWORD', '');
+define('MAIL_FROM', 'no-reply@prn.fr');
+
+// Création du premier administrateur (installation.php) : 20 caractères au hasard minimum.
+// À vider une fois le compte créé.
+define('INSTALL_KEY', '');

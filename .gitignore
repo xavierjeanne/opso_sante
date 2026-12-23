@@ -1,0 +1,17 @@
+# Secrets
+inc/conf.local.php
+.env
+*.pem
+*.key
+# Journaux et mails de test
+/logs/*
+!/logs/.htaccess
+*.log
+# Données
+*.sql
+!/back/sql/*.sql
+# Outils
+.claude/
+.idea/
+.DS_Store
+Thumbs.db

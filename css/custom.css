@@ -1,0 +1,33 @@
+/* Couleurs du logo Opso Santé */
+:root {
+    --main-color: #24a63c;
+    --main-dark: #1a7a2c; /* vert assez foncé pour du texte blanc ou des liens */
+    --second-color: #1d1e1c;
+}
+body { color: var(--second-color); font-family: "Open Sans", "Segoe UI", Arial, sans-serif; }
+a { color: var(--main-dark); }
+h1 { font-size: 1.9rem; font-weight: 600; margin-bottom: 1.25rem; }
+h2 { font-size: 1.25rem; font-weight: 600; margin: 1.5rem 0 .75rem; }
+.btn-primary {
+    --bs-btn-bg: var(--main-dark); --bs-btn-border-color: var(--main-dark);
+    --bs-btn-hover-bg: var(--second-color); --bs-btn-hover-border-color: var(--second-color);
+    --bs-btn-active-bg: var(--second-color); --bs-btn-active-border-color: var(--second-color);
+}
+.form-control:focus, .form-select:focus { border-color: var(--main-color); box-shadow: 0 0 0 .2rem rgba(36, 166, 60, .25); }
+.form-check-input:checked { background-color: var(--main-dark); border-color: var(--main-dark); }
+.page-link { color: var(--main-dark); }
+.active > .page-link { background: var(--main-dark); border-color: var(--main-dark); }
+
+.headtop { border-top: 5px solid var(--main-color); border-bottom: 1px solid #ddd; padding: 10px 0; }
+.headtop .logo { height: 64px; }
+.headtop .profil { text-decoration: none; color: var(--second-color); }
+.mainnav { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; }
+.mainnav a { color: var(--second-color); text-decoration: none; padding: .25rem 0; border-bottom: 2px solid transparent; }
+.mainnav a:hover, .mainnav a.active { border-bottom-color: var(--main-color); }
+
+.logblock { max-width: 400px; margin: 0 auto; padding: 8vh 16px 0; }
+.logblock h1 { font-size: 1.5rem; text-align: center; }
+.loglogo { display: block; margin: 0 auto 1.5rem; }
+.texte { max-width: 900px; }
+.fiche { display: grid; grid-template-columns: max-content 1fr; gap: .4rem 1.5rem; }
+.fiche dd { margin: 0; overflow-wrap: anywhere; }
